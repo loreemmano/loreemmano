@@ -1,7 +1,7 @@
 Hi, I'm Lorenzo. I study business at RSM in Rotterdam and build things on the side.
 
 **Now**
-- **Right Plate**: an agent for Rokid smart glasses that gets every allergy meal to the right seat at event dinners. Top 15 in the Rokid Glasses Hackathon, built with Dien Sharif.
+- **Right Plate**: an agent for Rokid smart glasses. Top 15 in the Rokid Glasses Hackathon, built with Dien Sharif.
 
 **Before**
 - **Plato**: 1st place, 8x Mobile Hackathon London, June 2026
